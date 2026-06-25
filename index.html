@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ColFix AC Service</title>
+
+<style>
+body{
+font-family:Arial,sans-serif;
+margin:0;
+padding:0;
+background:#f5f7fa;
+}
+
+header{
+background:#0b6efd;
+color:white;
+text-align:center;
+padding:30px;
+}
+
+header h1{
+margin:0;
+font-size:36px;
+}
+
+.hero{
+text-align:center;
+padding:40px 20px;
+}
+
+.btn{
+background:#25D366;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:5px;
+}
+
+.section{
+padding:30px;
+max-width:1000px;
+margin:auto;
+}
+
+.card{
+background:white;
+padding:20px;
+margin:15px 0;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+table,th,td{
+border:1px solid #ddd;
+}
+
+th,td{
+padding:12px;
+text-align:left;
+}
+
+input,textarea,select{
+width:100%;
+padding:10px;
+margin-top:5px;
+margin-bottom:15px;
+}
+
+button{
+background:#0b6efd;
+color:white;
+border:none;
+padding:12px;
+cursor:pointer;
+width:100%;
+}
+
+footer{
+background:#222;
+color:white;
+text-align:center;
+padding:20px;
+margin-top:30px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>❄️ ColFix AC Service</h1>
+<p>Fast, Reliable & Affordable AC Repair</p>
+</header>
+
+<section class="hero">
+<h2>AC Repair • Installation • Gas Filling • Maintenance</h2>
+<p>Service Area: Central Metro se 10 KM ke andar</p>
+<a class="btn" href="https://wa.me/917654748560">Book on WhatsApp</a>
+</section>
+
+<section class="section">
+
+<div class="card">
+<h2>Our Services</h2>
+<ul>
+<li>AC General Service</li>
+<li>AC Repair</li>
+<li>AC Installation</li>
+<li>AC Uninstallation</li>
+<li>AC Gas Filling</li>
+</ul>
+</div>
+
+<div class="card">
+<h2>Price List</h2>
+
+<table>
+<tr>
+<th>Service</th>
+<th>Price</th>
+</tr>
+
+<tr>
+<td>AC General Service</td>
+<td>₹549</td>
+</tr>
+
+<tr>
+<td>Inspection / Visit Charge</td>
+<td>₹199</td>
+</tr>
+
+<tr>
+<td>AC Gas Filling</td>
+<td>₹2400</td>
+</tr>
+
+<tr>
+<td>AC Installation</td>
+<td>₹1400</td>
+</tr>
+
+<tr>
+<td>AC Uninstallation</td>
+<td>₹900</td>
+</tr>
+
+<tr>
+<td>AC Repair</td>
+<td>After Inspection</td>
+</tr>
+
+</table>
+</div>
+
+<div class="card">
+<h2>Book Service</h2>
+
+<form onsubmit="sendWhatsApp(); return false;">
+
+<label>Name</label>
+<input type="text" id="name" required>
+
+<label>Mobile Number</label>
+<input type="text" id="mobile" required>
+
+<label>Address</label>
+<textarea id="address" required></textarea>
+
+<label>AC Type</label>
+<select id="ac">
+<option>Split AC</option>
+<option>Window AC</option>
+</select>
+
+<label>Problem Description</label>
+<textarea id="problem" required></textarea>
+
+<button type="submit">Book Now</button>
+
+</form>
+</div>
+
+</section>
+
+<footer>
+<p>Owner: Alamgir Alam</p>
+<p>Call / WhatsApp: 7654748560</p>
+<p>© 2026 ColFix AC Service</p>
+</footer>
+
+<script>
+function sendWhatsApp(){
+
+let name=document.getElementById("name").value;
+let mobile=document.getElementById("mobile").value;
+let address=document.getElementById("address").value;
+let ac=document.getElementById("ac").value;
+let problem=document.getElementById("problem").value;
+
+let msg=
+"New AC Service Booking%0A%0A"+
+"Name: "+name+"%0A"+
+"Mobile: "+mobile+"%0A"+
+"Address: "+address+"%0A"+
+"AC Type: "+ac+"%0A"+
+"Problem: "+problem;
+
+window.open("https://wa.me/917654748560?text="+msg);
+}
+</script>
+
+</body>
+</html>
